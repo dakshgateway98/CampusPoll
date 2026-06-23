@@ -201,7 +201,9 @@ CampusPoll-Backend/
     </td>
   </tr>
 </table>
-
+<a href="https://quickvote-frontend-yq18.vercel.app">
+  <img src="https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel" alt="Live Demo">
+</a>
 ## 📝 License
 
 This project is licensed under the MIT License.
