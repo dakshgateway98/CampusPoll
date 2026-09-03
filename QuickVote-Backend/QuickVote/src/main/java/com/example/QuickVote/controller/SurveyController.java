@@ -150,4 +150,11 @@ public class SurveyController {
         SurveyDTO survey = surveyService.getSurveyById(id);
         return ResponseEntity.ok(survey);
     }
+
+    @GetMapping("/{id}/questions")
+    public ResponseEntity<SurveyQuestionsDTO> getSurveyQuestions(@PathVariable Long id) {
+        return surveyRepository.findById(id)
+                .map(survey -> ResponseEntity.ok(surveyMapper.mapToQuestionsDto(survey)))
+                .orElseGet(() -> ResponseEntity.notFound().build());
+    }
 }

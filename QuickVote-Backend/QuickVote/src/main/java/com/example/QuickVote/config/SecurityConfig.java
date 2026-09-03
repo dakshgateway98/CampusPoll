@@ -39,14 +39,13 @@ public class SecurityConfig {
                         .requestMatchers(
                                 "/api/admins/register",
                                 "/api/admins/login",
-                                "/api/admins/pending",
                                 "/auth/send-otp",
                                 "/auth/verify-otp",
                                 "/auth/getInstitute"
                         ).permitAll()
 
-                        // 🔐 SuperAdmin-only endpoints
                         .requestMatchers(
+                                "/api/admins/pending",
                                 "/api/admins/approved",
                                 "/api/admins/process"
                         ).hasRole("SUPERADMIN")

@@ -9,9 +9,11 @@ public class QuestionDTO {
     private String text;
     private List<String> options;
 
+    public QuestionDTO() {}
+
     public QuestionDTO(String text, List<String> options) {
         this.text = text;
-        this.options=options;
+        this.options = options;
     }
 
     public Long getId() {

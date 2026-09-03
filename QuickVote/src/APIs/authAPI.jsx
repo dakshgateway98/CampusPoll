@@ -1,10 +1,11 @@
 import axios from "axios";
+import { API_BASE_URL } from "../config";
 
-const API_BASE_URL = "http://localhost:8080/auth";
+const AUTH_URL = `${API_BASE_URL}/auth`;
 
 export const sendOtp = async (email) => {
   try {
-    await axios.post(`${API_BASE_URL}/send-otp`, { email }, {
+    await axios.post(`${AUTH_URL}/send-otp`, { email }, {
       headers: { "Content-Type": "application/json" }
     });
     return { success: true };
@@ -15,7 +16,7 @@ export const sendOtp = async (email) => {
 
 export const verifyOtp = async (email, otp) => {
   try {
-    const response = await axios.post(`${API_BASE_URL}/verify-otp`, { email, otp }, {
+    const response = await axios.post(`${AUTH_URL}/verify-otp`, { email, otp }, {
       headers: { "Content-Type": "application/json" }
     });
 

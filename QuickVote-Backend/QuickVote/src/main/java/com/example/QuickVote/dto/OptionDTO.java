@@ -4,7 +4,8 @@ public class OptionDTO {
     private Long id;
     private String optionText;
 
-    // Constructor
+    public OptionDTO() {}
+
     public OptionDTO(Long id, String optionText) {
         this.id = id;
         this.optionText = optionText;

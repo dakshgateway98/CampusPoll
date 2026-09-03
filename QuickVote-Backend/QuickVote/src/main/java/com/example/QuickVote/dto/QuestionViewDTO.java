@@ -1,19 +1,12 @@
-//package com.example.QuickVote.dto;
-//
-//public class QuestionDTORenamed {
-//}
 package com.example.QuickVote.dto;
-
-import com.example.QuickVote.model.Option;
 
 import java.util.List;
 
-public class QuestionDTORenamed {
+public class QuestionViewDTO {
     private Long id;
     private String text;
-    private List<Option> options;
+    private List<OptionDTO> options;
 
-    // Getters and Setters
     public Long getId() {
         return id;
     }
@@ -30,12 +23,11 @@ public class QuestionDTORenamed {
         this.text = text;
     }
 
-    public List<Option> getOptions() {
+    public List<OptionDTO> getOptions() {
         return options;
     }
 
-    public void setOptions(List<Option> options) {
+    public void setOptions(List<OptionDTO> options) {
         this.options = options;
     }
 }
-

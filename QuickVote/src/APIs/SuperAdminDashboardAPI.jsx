@@ -1,8 +1,8 @@
 import axios from "axios";
 import { jwtDecode } from "jwt-decode";
+import { API_BASE_URL } from "../config";
 
-// Base URL for API calls
-const API_BASE_URL = "http://localhost:8080/api";
+const API = `${API_BASE_URL}/api`;
 
 // Function to get JWT token from localStorage
 export const getToken = () => {
@@ -37,7 +37,7 @@ export const getSuperAdminData = () => {
 export const fetchPendingAdmins = async () => {
   try {
     const token = getToken();
-    const response = await axios.get(`${API_BASE_URL}/admins/pending`, {
+    const response = await axios.get(`${API}/admins/pending`, {
       headers: {
         Authorization: `Bearer ${token}`
       }
@@ -53,7 +53,7 @@ export const fetchPendingAdmins = async () => {
 export const fetchApprovedAdmins = async () => {
   try {
     const token = getToken();
-    const response = await axios.get(`${API_BASE_URL}/admins/approved`, {
+    const response = await axios.get(`${API}/admins/approved`, {
       headers: {
         Authorization: `Bearer ${token}`
       }
@@ -69,7 +69,7 @@ export const fetchApprovedAdmins = async () => {
 export const processAdminRequest = async (email, status) => {
   try {
     const token = getToken();
-    await axios.post(`${API_BASE_URL}/admins/process`, 
+    await axios.post(`${API}/admins/process`, 
       { email, status },
       {
         headers: {

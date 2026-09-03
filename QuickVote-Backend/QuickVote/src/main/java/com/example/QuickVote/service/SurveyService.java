@@ -23,7 +23,7 @@ import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
 @Service
-public class    SurveyService {
+public class SurveyService {
 
     @Autowired
     private SurveyRepository surveyRepository;

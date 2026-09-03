@@ -1,0 +1,12 @@
+node_modules/
+dist/
+target/
+build/
+.env
+.env.local
+.env.*.local
+*.log
+.idea/
+.vscode/
+*.iml
+.DS_Store
